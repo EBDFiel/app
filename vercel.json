@@ -1,0 +1,16 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "app\\.ebdfiel\\.com\\.br"
+        }
+      ],
+      "destination": "https://secretaria.ebdfiel.com.br/",
+      "statusCode": 302
+    }
+  ]
+}
